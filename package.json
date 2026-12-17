@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "devDependencies": {
+    "@sanity/blueprints": "0.41.2",
+    "@sanity/functions": "1.13.0",
+    "@types/node": "^24.19.5"
+  }
+}
